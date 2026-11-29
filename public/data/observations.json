@@ -1,6 +1,86 @@
 [
   {
     "source": "ANSA",
+    "title": "L'Anm: 'Non si può avere paura delle indagini, anche quando gli effetti sono devastanti'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/la-mozione-dellanm-no-ai-giudizi-anticipati-si-rifiuti-il-protagonismo_3387b0fe-aca4-4126-932a-90914bfb3866.html",
+    "published_at": "2026-11-29T13:45:56.000Z",
+    "fingerprint": "611a404aa92d31518749b6738d9622217f5d11ac",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Salvatore Esposito: 'Sono un attore che non vuole mai lasciare indifferenti'",
+    "link": "https://www.ansa.it/sito/notizie/cultura/tv/2026/11/29/salvatore-esposito-sono-un-attore-che-non-vuole-mai-lasciare-indifferenti_9c3d7190-2710-47b5-a675-1ce940f19058.html",
+    "published_at": "2026-11-29T11:55:12.000Z",
+    "fingerprint": "cce83d0fa5423557b4af943130a815906027c98f",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Terremoto ieri vicino Los Angeles, aereo costretto ad interrompere l'atterraggio",
+    "link": "https://www.ansa.it/sito/videogallery/mondo/2026/11/29/terremoto-vicino-los-angeles-aereo-costretto-ad-interrompere-latterraggio_7ed1cb25-a3ab-44a5-a559-2ac0b6dce7ac.html",
+    "published_at": "2026-11-29T09:21:26.000Z",
+    "fingerprint": "6044e7622c13214aba5a6a0385086f31db58ce75",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Il Palmeiras vince la Copa Libertadores, la gioia dei tifosi",
+    "link": "https://www.ansa.it/sito/videogallery/calcio/2026/11/29/il-palmeiras-vince-la-copa-libertadores-la-gioia-dei-tifosi_b3b1726a-aa32-4b24-a5f7-5db7a70b78d2.html",
+    "published_at": "2026-11-29T09:11:34.000Z",
+    "fingerprint": "7032ced28196d5f719e9b1034b902f972338666f",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+    "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+    "published_at": "2026-11-29T08:41:43.000Z",
+    "fingerprint": "e2401be115bf62a2f853551ec9fbcb8ebdba1fec",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "link": "https://github.com/petabyt/clanker-rkqemu",
+    "published_at": "2026-11-29T04:52:21.000Z",
+    "fingerprint": "b268c2900665e4cad19119a2693fcb4474a1e823",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Skillland",
+    "link": "https://www.producthunt.com/products/skillland",
+    "published_at": "2026-11-28T19:43:36.000Z",
+    "fingerprint": "4ca7132a5118154c9e7b6deddd5865bda54018c2",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "\"Siamo serie\": Slow Horses, Neve rossa - On Dangerous Ground, Halley",
+    "link": "https://www.ansa.it/sito/videogallery/spettacolo/2026/11/28/siamo-serie-slow-horses-neve-rossa-on-dangerous-ground-halley_607c9437-a7e5-4ce9-a8d5-46161088a0dd.html",
+    "published_at": "2026-11-28T16:51:49.000Z",
+    "fingerprint": "8f73bd4a1d1d3e727ae254ec75c8ee8002c24442",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "An exhaustive review of design tool hover areas",
+    "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+    "published_at": "2026-11-28T14:49:00.000Z",
+    "fingerprint": "437dc96b628a4e590064b8626d7febf34d38c364",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "The Apeer2 ITX Case Puts Your PC Where the Monitor Stand Would Go",
+    "link": "https://www.yankodesign.com/2026/11/28/the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go/?utm_source=rss&utm_medium=rss&utm_campaign=the-apeer2-itx-case-puts-your-pc-where-the-monitor-stand-would-go",
+    "published_at": "2026-11-28T14:20:16.000Z",
+    "fingerprint": "ba408071a028a8f8664254355d672ce7f45fb21e",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
     "title": "Albanese verso l'Italia: 'Grazie al popolo di Costa Rica, tornerò quando sarà libera'",
     "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/28/albanese-trattenuta-in-costa-rica-finalmente-fuori-dallaeroporto_595b3245-2da6-4c1f-879b-14d9dda01a6c.html",
     "published_at": "2026-11-28T13:55:08.000Z",
@@ -69,6 +149,14 @@
     "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/11/28/piu-satelliti-che-stelle-nel-cielo-notturno-di-molte-citta_6c95c2c1-f28e-4269-94e8-24e9cc6a2172.html",
     "published_at": "2026-11-28T07:18:11.000Z",
     "fingerprint": "f69af8b5e3d5857df377e5c78366e2e93fa28405",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Munito AI",
+    "link": "https://www.producthunt.com/products/munito-ai",
+    "published_at": "2026-11-27T22:38:15.000Z",
+    "fingerprint": "58a388a5d3e17e6b003aad2f1137e3bae7d04ea3",
     "micro_judgment": null
   },
   {
@@ -357,6 +445,14 @@
     "link": "https://www.producthunt.com/products/bento-11",
     "published_at": "2026-11-25T18:11:07.000Z",
     "fingerprint": "992ff3087ed0c24a9203997120d0613c205bb872",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "DissNation",
+    "link": "https://www.producthunt.com/products/dissnation",
+    "published_at": "2026-11-25T17:53:27.000Z",
+    "fingerprint": "cfcdd82f27905c57c9a2d7268e3ba4f9c6a81218",
     "micro_judgment": null
   },
   {
@@ -653,6 +749,14 @@
     "link": "https://www.yankodesign.com/2026/11/23/nike-ovolo-2-0-black-stealth-reworks-the-shox-inspired-silhouette-with-a-gravity-defying-heel-design/?utm_source=rss&utm_medium=rss&utm_campaign=nike-ovolo-2-0-black-stealth-reworks-the-shox-inspired-silhouette-with-a-gravity-defying-heel-design",
     "published_at": "2026-11-23T20:20:30.000Z",
     "fingerprint": "efa5c19f8c624360afc4e3847c14677f3bd662b4",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "T-Scriptor for iPhone & iPad",
+    "link": "https://www.producthunt.com/products/t-scriptor",
+    "published_at": "2026-11-23T19:46:30.000Z",
+    "fingerprint": "14b100f22b207d9fb610096487ded9514c6237f1",
     "micro_judgment": null
   },
   {
@@ -2085,6 +2189,14 @@
     "link": "https://www.yankodesign.com/2026/11/13/volkswagen-caddy-gets-a-compact-campervan-makeover-with-a-pop-up-roof-and-clever-interior/?utm_source=rss&utm_medium=rss&utm_campaign=volkswagen-caddy-gets-a-compact-campervan-makeover-with-a-pop-up-roof-and-clever-interior",
     "published_at": "2026-11-13T15:20:24.000Z",
     "fingerprint": "e3973be5e247ab1dac30c71e664b9c00bfaf18a6",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Bublr",
+    "link": "https://www.producthunt.com/products/bublr",
+    "published_at": "2026-11-13T14:07:23.000Z",
+    "fingerprint": "395ee52dee55bea143858452585136de28c0836a",
     "micro_judgment": null
   },
   {
@@ -3957,6 +4069,14 @@
     "link": "https://www.producthunt.com/products/extraorbital-deleted-1365752",
     "published_at": "2026-11-03T15:25:43.000Z",
     "fingerprint": "52f39c385141407ee8156fe652510858ca9849bf",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "curlr",
+    "link": "https://www.producthunt.com/products/curlr",
+    "published_at": "2026-11-03T12:53:21.000Z",
+    "fingerprint": "50a424ffc224e9a5831817ad52e69858cf5c1f82",
     "micro_judgment": null
   },
   {
