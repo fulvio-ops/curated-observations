@@ -1,6 +1,118 @@
 [
   {
     "source": "ANSA",
+    "title": "Nuova condanna per Sarkozy per il caso dei fondi libici",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/giudici-confermano-in-appello-lassociazione-per-delinquere-a-sarkozy_9207d6a5-951e-4063-9dde-bd451bcfba24.html",
+    "published_at": "2026-11-30T16:15:37.000Z",
+    "fingerprint": "461a3ebe1ef5adab16b090f4902f28c32714247f",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Garlasco, la procura chiede la revisione della sentenza di condanna di Alberto Stasi. 'Nuovi elementi per un'assoluzione'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/tg1-perquisizioni-nelle-abitazioni-degli-ex-legali-di-andrea-sempio-_3925b9da-766a-4745-8836-0540f8715cd3.html",
+    "published_at": "2026-11-30T15:58:41.000Z",
+    "fingerprint": "47e464351b2b4190de67717f1e97339ba4555fb4",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Pensiero Solido, Premio Nazionale Comunicazione Costruttiva 2026",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/pensiero-solido-premio-nazionale-comunicazione-costruttiva-2026_d9bde169-49a2-4cd1-8712-faba609bec0f.html",
+    "published_at": "2026-11-30T15:13:14.000Z",
+    "fingerprint": "a2b99798f02bf0d7d8dc0a5b7fb397d6ab7e4249",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Aids, l'allarme degli infettivologi: 'No ai tagli al Fondo Globale o si rischia la ripresa dell'epidemia'",
+    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/aids-infettivologi-no-a-tagli-fondo-globale-o-si-rischia-ripresa-epidemia_db218a33-23e7-45f9-bf16-19bf8f7c1f12.html",
+    "published_at": "2026-11-30T15:08:39.000Z",
+    "fingerprint": "f86cab266844432fa3922ba66bd29fa73993aa18",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Teheran contesta la presenza dei due italiani nella base attaccata in Kuwait",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/11/30/teheran-contesta-la-presenza-dei-2-italiani-nella-base-attaccata-in-kuwait_9cfa9fbf-e033-45c2-bb16-4dbc92113c30.html",
+    "published_at": "2026-11-30T14:38:55.000Z",
+    "fingerprint": "b4543e528bc613d7de9d923a6c73905f5e5112ec",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "link": "https://github.com/QuixiAI/nvdriver",
+    "published_at": "2026-11-30T12:24:47.000Z",
+    "fingerprint": "a377326869c4a471615683002377fadd7c59ef04",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "People report Claude sabotages any ML-related projects/tasks",
+    "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+    "published_at": "2026-11-30T12:09:28.000Z",
+    "fingerprint": "40d197b2611e6d40dd9713aa500193703fc85b98",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "some cars are built for the road, others have much stranger plans",
+    "link": "https://www.designboom.com/design/cars-road-stranger-plans-experimental-unusual-concept/",
+    "published_at": "2026-11-30T11:50:07.000Z",
+    "fingerprint": "6a7f59f3c9e9b2921c810edb0b3e0ea48c87a72f",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Primo anno di PastAut, la 'Lasagna Sbagliata' arriva anche a cena",
+    "link": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/11/30/primo-anno-di-pastaut-la-lasagna-sbagliata-arriva-anche-a-cena_a5e29f57-bf6f-4120-9f1d-ffcc1216c310.html",
+    "published_at": "2026-11-30T11:21:59.000Z",
+    "fingerprint": "4b95e9878a2bb90b71949ee83963331ae36f662b",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Bossetti: 'Sono innocente, sul Dna un errore inquietante del Ris'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/30/bossetti-sono-innocente-sul-dna-un-errore-inquietante-del-ris_4b352d5d-5131-41e4-9a0b-6a9044f530f4.html",
+    "published_at": "2026-11-30T11:20:44.000Z",
+    "fingerprint": "a13eb35a7cf19f5a3c49d120b56644fbcee99749",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Emulator for Symbolics XL-1200 Lisp machine",
+    "link": "https://unya.github.io/xl1200-emu/",
+    "published_at": "2026-11-30T04:17:15.000Z",
+    "fingerprint": "1f0b2a7a450f99ffb745e76669c4056599233766",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "TechDAS’s $37,000 Turntable floats your records on air and holds them down with a vacuum",
+    "link": "https://www.yankodesign.com/2026/11/29/techdass-37000-turntable-floats-your-records-on-air-and-holds-them-down-with-a-vacuum/?utm_source=rss&utm_medium=rss&utm_campaign=techdass-37000-turntable-floats-your-records-on-air-and-holds-them-down-with-a-vacuum",
+    "published_at": "2026-11-29T20:15:52.000Z",
+    "fingerprint": "e56dc81e0dee2d4261515b4c21465af682c787f6",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Kogvio 2.0",
+    "link": "https://www.producthunt.com/products/kogvio",
+    "published_at": "2026-11-29T19:43:13.000Z",
+    "fingerprint": "7f5257143f12a80533ab0a4670fb91a6be1d0f13",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "not24get.me",
+    "link": "https://www.producthunt.com/products/not24get",
+    "published_at": "2026-11-29T19:26:07.000Z",
+    "fingerprint": "68c4eeaa8a23b1961facbcdcc43ef7b8ad860095",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
     "title": "L'Anm: 'Non si può avere paura delle indagini, anche quando gli effetti sono devastanti'",
     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/la-mozione-dellanm-no-ai-giudizi-anticipati-si-rifiuti-il-protagonismo_3387b0fe-aca4-4126-932a-90914bfb3866.html",
     "published_at": "2026-11-29T13:45:56.000Z",
@@ -149,6 +261,14 @@
     "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/11/28/piu-satelliti-che-stelle-nel-cielo-notturno-di-molte-citta_6c95c2c1-f28e-4269-94e8-24e9cc6a2172.html",
     "published_at": "2026-11-28T07:18:11.000Z",
     "fingerprint": "f69af8b5e3d5857df377e5c78366e2e93fa28405",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Superserve",
+    "link": "https://www.producthunt.com/products/superserve",
+    "published_at": "2026-11-27T22:38:18.000Z",
+    "fingerprint": "6a95f8c138ca73c6287f46487535f031e4e836f6",
     "micro_judgment": null
   },
   {
@@ -320,6 +440,14 @@
     "micro_judgment": null
   },
   {
+    "source": "Product Hunt",
+    "title": "Stackpulse",
+    "link": "https://www.producthunt.com/products/stackpulse-2",
+    "published_at": "2026-11-26T13:40:59.000Z",
+    "fingerprint": "da81abe3c168d42d7638b6e86178ccd72ef750e5",
+    "micro_judgment": null
+  },
+  {
     "source": "ANSA",
     "title": "Via libera alla mega-costellazione Starmind di Musk, fino a 1 milione di satelliti",
     "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/11/26/via-libera-alla-mega-costellazione-starmind-di-musk-fino-a-1-milione-di-satelliti_33756ef2-b8ec-457a-96fb-5c147cb96539.html",
@@ -413,6 +541,14 @@
     "link": "https://www.producthunt.com/products/remove-silence",
     "published_at": "2026-11-26T01:07:23.000Z",
     "fingerprint": "a2382354b301d37602c0762643298712786262ba",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Fere AI 2.0",
+    "link": "https://www.producthunt.com/products/fere-ai",
+    "published_at": "2026-11-25T23:29:23.000Z",
+    "fingerprint": "df4de1f983ce9e87b93da0c1591b4c10ac5b06bd",
     "micro_judgment": null
   },
   {
@@ -893,6 +1029,14 @@
     "link": "https://www.producthunt.com/products/open-source-solana-wallet",
     "published_at": "2026-11-22T22:44:38.000Z",
     "fingerprint": "f0b2814df3bc7ec11ec0be0bead095d3645e28cc",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Nobody Knows My App",
+    "link": "https://www.producthunt.com/products/nobody-knows-my-app-nykma",
+    "published_at": "2026-11-22T21:56:06.000Z",
+    "fingerprint": "373560c8f3dec98c2af8bccb7adc93f9e1b27e13",
     "micro_judgment": null
   },
   {
