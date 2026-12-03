@@ -1,10 +1,186 @@
 [
   {
+    "source": "Hacker News · frontpage",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "published_at": "2026-12-03T03:58:00.000Z",
+    "fingerprint": "98663e66832e1f74d4a5cd8c721dd034f6d8158e",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "L'ira del Papa per la Cisgiordania: 'Contro le chiese attacchi razzisti'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/tre-soldati-israeliani-arrestati-per-le-violenze-in-cisgiordania_51b023b9-bfdd-4f9e-bc6d-76bce9706dd3.html",
+    "published_at": "2026-12-03T02:47:36.000Z",
+    "fingerprint": "7df5517b0306bd43fe45114f7fe9a2c6c87857e3",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "how design studios host image-heavy portfolios and large client files without slowdowns",
+    "link": "https://www.designboom.com/readers/design-studios-image-heavy-portfolios-large-client-files-without-slowdowns-bluevps/",
+    "published_at": "2026-12-03T02:45:05.000Z",
+    "fingerprint": "858b6e8e5cf1d62cc4e1607aed1e95a85d152da5",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "TECNO’s Bizarre Phone Camera Concept Puts 3 Lenses On A Rotating Turret Around A 200MP Sensor",
+    "link": "https://www.yankodesign.com/2026/12/02/tecnos-bizarre-phone-camera-concept-puts-3-lenses-on-a-rotating-turret-around-a-200mp-sensor/?utm_source=rss&utm_medium=rss&utm_campaign=tecnos-bizarre-phone-camera-concept-puts-3-lenses-on-a-rotating-turret-around-a-200mp-sensor",
+    "published_at": "2026-12-03T02:00:17.000Z",
+    "fingerprint": "929e1f594cc72de36d5f7260e2d54ff59b805566",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Il Como si ferma subito in Coppa Italia, al Sinigaglia festa grigiorossa",
+    "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/02/il-como-si-ferma-subito-in-coppa-italia-al-sinigaglia-festa-grigiorossa_19f35209-c1b8-45b9-aeb6-9ed706748969.html",
+    "published_at": "2026-12-02T22:11:40.000Z",
+    "fingerprint": "d3e7fabfe30149dc488e2a12b1d1b3765896e132",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "After a year of tinkering, my factory is finally running smoothly",
+    "link": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+    "published_at": "2026-12-02T21:52:43.000Z",
+    "fingerprint": "4166f3789537c75842250e33ead423d2227534b5",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "published_at": "2026-12-02T21:26:00.000Z",
+    "fingerprint": "b3c1aa4ff79e9ea0993d6a236ea780d74e68a9d6",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+    "link": "https://guitarist.tools",
+    "published_at": "2026-12-02T20:40:38.000Z",
+    "fingerprint": "8c3eb36489873159311d491eda4002efbe2dee93",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "published_at": "2026-12-02T20:28:54.000Z",
+    "fingerprint": "37abc6f9ab39dad7abfba80af9c75839e10aa5ec",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Tajani, con Baku salto di qualità per diversificare i mercati",
+    "link": "https://www.ansa.it/sito/podcast/in_diretta_dal_mondo/2026/12/01/tajani-con-baku-salto-di-qualita-per-diversificare-i-mercati_c53c7053-2e7e-4be7-aeb0-7d43b55688f1.html",
+    "published_at": "2026-12-02T17:49:56.000Z",
+    "fingerprint": "8fbc4fcdf17ca122b5078e585e02eac6c6e91e6b",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Super Bowl LXI, Alicia Keys sarà protagonista della cerimonia di apertura",
+    "link": "https://www.ansa.it/sito/notizie/sport/2026/12/02/super-bowl-lxi-alicia-keys-sara-protagonista-della-cerimonia-di-apertura_39c10c9f-1122-474b-a464-0d839c7540b7.html",
+    "published_at": "2026-12-02T16:36:04.000Z",
+    "fingerprint": "4cc837adf464383cce277a65733db1b3d01de030",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "A Superyacht Concept With a Suite That Could Anchor Without It",
+    "link": "https://www.yankodesign.com/2026/12/02/a-superyacht-concept-with-a-suite-that-could-anchor-without-it/?utm_source=rss&utm_medium=rss&utm_campaign=a-superyacht-concept-with-a-suite-that-could-anchor-without-it",
+    "published_at": "2026-12-02T16:20:39.000Z",
+    "fingerprint": "c7cc65b05a1d3cc36334489bf22259f195e30a97",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Nella più grande mappa della Via Lattea 2 miliardi di stelle",
+    "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/02/nella-piu-vasta-mappa-della-via-lattea-2-miliardi-di-stelle_bc568861-4815-4a97-9d2d-3f9b64fe3ba1.html",
+    "published_at": "2026-12-02T13:17:05.000Z",
+    "fingerprint": "23d1b3744aaa7280967162990badaf1248848c54",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Video shock di un arresto in Colorado, una bambina cerca di difendere la madre",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/video-shock-di-un-arresto-in-colorado-una-bambina-cerca-di-difendere-la-madre_a77fcc0b-efec-4397-bdb8-211edc39c474.html",
+    "published_at": "2026-12-02T13:13:20.000Z",
+    "fingerprint": "8225417ad309e7e7e6695cb92e8b9763637a50fc",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "who gets to move freely through the city?",
+    "link": "https://www.designboom.com/architecture/freely-city-urban-mobility-right/",
+    "published_at": "2026-12-02T11:50:31.000Z",
+    "fingerprint": "fe2e609e2a6ce785990e41fb8f8945c67927007c",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "wind chimes, bone conduction robots and dozens more installations headline DESIGNART TOKYO",
+    "link": "https://www.designboom.com/design/designart-tokyo-2026/",
+    "published_at": "2026-12-02T11:00:27.000Z",
+    "fingerprint": "cdd426ee4954d0c553128816d18726771cc10138",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "a swimming pool of oversized pills fills Cj hendry’s pharmacy in miami design district",
+    "link": "https://www.designboom.com/art/swimming-pool-oversized-pills-beads-cj-hendry-pharmacy-miami-design-district/",
+    "published_at": "2026-12-02T10:44:09.000Z",
+    "fingerprint": "e9011db11d0ffe30c1626b743a804a7aad2253ae",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "designboom listens: six n. five traces the flow of matter through music",
+    "link": "https://www.designboom.com/design/designboom-listens-sixnfive-ezequiel-pini-flow-matter-music/",
+    "published_at": "2026-12-02T10:25:44.000Z",
+    "fingerprint": "5034bf71fb7b2e546546229b327d53b623ae3ea0",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "SICIS turns pools into architectural signature using mosaic, glass and light",
+    "link": "https://www.designboom.com/design/sicis-pools-art-architectural-signature/",
+    "published_at": "2026-12-02T09:50:19.000Z",
+    "fingerprint": "bebe8a8f71e5af619ac975a12c97ae820e710f0f",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "herzog & de meuron’s memphis art museum opens on the mississippi riverfront",
+    "link": "https://www.designboom.com/architecture/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania/",
+    "published_at": "2026-12-02T09:01:40.000Z",
+    "fingerprint": "f88e953b5671e48b647aab5647559c0313dc0934",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Wafflenote",
+    "link": "https://www.producthunt.com/products/wafflenote",
+    "published_at": "2026-12-02T04:23:44.000Z",
+    "fingerprint": "fe08319a0eb3baf6b9fb3cf552397c2b600365ae",
+    "micro_judgment": null
+  },
+  {
     "source": "Yanko Design",
     "title": "Childhood Building Blocks Inspire a Modular Cork Furniture Collection for Adults.",
     "link": "https://www.yankodesign.com/2026/12/01/childhood-building-blocks-inspire-a-modular-cork-furniture-collection-for-adults/?utm_source=rss&utm_medium=rss&utm_campaign=childhood-building-blocks-inspire-a-modular-cork-furniture-collection-for-adults",
     "published_at": "2026-12-01T23:30:39.000Z",
     "fingerprint": "6c9e41be6e9c620558c0768a129c217d4f7ad2de",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "REA Cloud",
+    "link": "https://www.producthunt.com/products/rea-cloud",
+    "published_at": "2026-12-01T22:32:14.000Z",
+    "fingerprint": "1ae02bb0533f9eabc9f7ab6c05316acd12708313",
     "micro_judgment": null
   },
   {
@@ -61,6 +237,14 @@
     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/huang-ho-commesso-errori-gravi-ma-non-ho-dato-nessuninformazione-segreta_ef4ce153-6f8e-46f6-a6f6-aad4704416e5.html",
     "published_at": "2026-12-01T19:01:57.000Z",
     "fingerprint": "16e189e0e9406faa86acd35728529b778b1e8859",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Singularity",
+    "link": "https://www.producthunt.com/products/hawky-3",
+    "published_at": "2026-12-01T18:07:10.000Z",
+    "fingerprint": "d8f035a3a89526596640707ef865cc10788fa10b",
     "micro_judgment": null
   },
   {
@@ -485,6 +669,14 @@
     "link": "https://www.yankodesign.com/2026/11/27/segways-parent-company-designed-a-tron-light-cycle-with-a-roof-and-a-recliner/?utm_source=rss&utm_medium=rss&utm_campaign=segways-parent-company-designed-a-tron-light-cycle-with-a-roof-and-a-recliner",
     "published_at": "2026-11-27T20:20:20.000Z",
     "fingerprint": "54645b5788f8ed2d99ced044c8a6ca3718dfbe88",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "withvibe",
+    "link": "https://www.producthunt.com/products/withvibe",
+    "published_at": "2026-11-27T17:21:32.000Z",
+    "fingerprint": "7255ddd6e4f4178d2415bdc3c34ad09e3234323d",
     "micro_judgment": null
   },
   {
@@ -1064,6 +1256,14 @@
     "micro_judgment": null
   },
   {
+    "source": "Product Hunt",
+    "title": "Localhero.ai",
+    "link": "https://www.producthunt.com/products/localhero-ai",
+    "published_at": "2026-11-23T22:12:21.000Z",
+    "fingerprint": "f68939eac9c37e393625d61d259867401e03831f",
+    "micro_judgment": null
+  },
+  {
     "source": "Yanko Design",
     "title": "An Ultralight Tent That Actually Makes Room for Tall Hikers",
     "link": "https://www.yankodesign.com/2026/11/23/an-ultralight-tent-that-actually-makes-room-for-tall-hikers/?utm_source=rss&utm_medium=rss&utm_campaign=an-ultralight-tent-that-actually-makes-room-for-tall-hikers",
@@ -1189,6 +1389,14 @@
     "link": "https://www.yankodesign.com/2026/11/23/teknions-quick-shift-standing-desk-adjusts-without-a-power-cord/?utm_source=rss&utm_medium=rss&utm_campaign=teknions-quick-shift-standing-desk-adjusts-without-a-power-cord",
     "published_at": "2026-11-23T09:15:58.000Z",
     "fingerprint": "7e57385d50daaa7de756e0530abc9c839e026ab2",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "SoKal: Shared Calendar",
+    "link": "https://www.producthunt.com/products/sokal",
+    "published_at": "2026-11-23T08:32:48.000Z",
+    "fingerprint": "9afbc5108fa09d6a0064c4f7be749b3f575e8114",
     "micro_judgment": null
   },
   {
