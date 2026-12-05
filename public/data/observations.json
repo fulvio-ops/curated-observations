@@ -1,6 +1,174 @@
 [
   {
     "source": "ANSA",
+    "title": "Il richiamo dell'Agenzia nazionale: 'Rafforzare i sistemi digitali protetti da crittografia'",
+    "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/05/il-richiamo-dellagenzia-nazionale-rafforzare-i-sistemi-digitali-protetti-da-crittografia_10c0c52a-9a8a-4d5f-8934-d6c6e021ad2b.html",
+    "published_at": "2026-12-05T14:03:19.000Z",
+    "fingerprint": "27d7b80dd0686d4a6fba43baccceba61ca13e6a0",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Un F-16 Usa precipita vicino a Hormuz. L'Iran: 'Abbattuto da fuoco amico'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/05/caccia-f-16-usa-precipita-vicino-a-hormuz-pilota-salvato-da-nave-drone-americana_cafde545-e202-47e4-9b41-da6a46105394.html",
+    "published_at": "2026-12-05T14:01:39.000Z",
+    "fingerprint": "4444b3a2ea75bf2abd1884acc37f8704094f3980",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "I'm Done Playing with My Python",
+    "link": "https://grandimam.net/posts/i-m-done-playing-with-my-python/",
+    "published_at": "2026-12-05T11:21:20.000Z",
+    "fingerprint": "99e80266e41500cfa84f6618dea6995d51a626d8",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Attention Costs $100k",
+    "link": "https://tornikeo.com/your-attention-costs-100k/",
+    "published_at": "2026-12-05T10:41:53.000Z",
+    "fingerprint": "0bdf34c46fa5a175ea0eb9a2ee60ef555c518457",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Mercatini di Natale, quasi 900 in Italia con un giro d'affari di 780 milioni",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/mercatini-di-natale-quasi-900-in-italia-con-un-giro-daffari-di-780-milioni_1c828955-a4b3-4fa9-b61a-ef2f5c7fb3a0.html",
+    "published_at": "2026-12-05T10:03:18.000Z",
+    "fingerprint": "3aa656bc25fe935c7b305dfa89b056b4c9b11be8",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Confcom, dalle tredicesime 48,6 miliardi per i consumi, livello record",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/05/confcom-dalle-tredicesime-486-miliardi-per-i-consumi-livello-record_59cce099-f392-41cd-b099-769e6ad406c1.html",
+    "published_at": "2026-12-05T09:36:59.000Z",
+    "fingerprint": "43973de2efd5dac11aadfaab80a029d972ba810e",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "published_at": "2026-12-05T06:44:19.000Z",
+    "fingerprint": "fa9d06f78d94feb873050b364a1bc3e7de934986",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "link": "https://tinybrowser.ericc.ch/",
+    "published_at": "2026-12-05T01:48:41.000Z",
+    "fingerprint": "ea38c29f82b04856ba715932071f85865ab44e73",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "Two Coats Zip Into a Hammock, but Not Without a Partner",
+    "link": "https://www.yankodesign.com/2026/12/04/two-coats-zip-into-a-hammock-but-not-without-a-partner/?utm_source=rss&utm_medium=rss&utm_campaign=two-coats-zip-into-a-hammock-but-not-without-a-partner",
+    "published_at": "2026-12-05T01:30:46.000Z",
+    "fingerprint": "543314107d010f80545b2567e0760890845f8cf6",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "A Climbing Shoe With a Detachable Shell Could Change How Climbers Experience the Outdoors",
+    "link": "https://www.yankodesign.com/2026/12/04/a-climbing-shoe-with-a-detachable-shell-could-change-how-climbers-experience-the-outdoors/?utm_source=rss&utm_medium=rss&utm_campaign=a-climbing-shoe-with-a-detachable-shell-could-change-how-climbers-experience-the-outdoors",
+    "published_at": "2026-12-04T23:30:06.000Z",
+    "fingerprint": "00b490da542633e59cffa91dccd998a153e6c4b7",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "One Knife Handle, Four Swappable Blades: Inside TRUE’s Swift Edge Modular Design",
+    "link": "https://www.yankodesign.com/2026/12/04/one-knife-handle-four-swappable-blades-inside-trues-swift-edge-modular-design/?utm_source=rss&utm_medium=rss&utm_campaign=one-knife-handle-four-swappable-blades-inside-trues-swift-edge-modular-design",
+    "published_at": "2026-12-04T20:20:34.000Z",
+    "fingerprint": "ecb57fa26ec7b164f048fa2e2cc8963682de7d9a",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "LEGO built Dune’s sandworm, and it comes with a thumper that actually thumps",
+    "link": "https://www.yankodesign.com/2026/12/04/lego-built-dunes-sandworm-and-it-comes-with-a-thumper-that-actually-thumps/?utm_source=rss&utm_medium=rss&utm_campaign=lego-built-dunes-sandworm-and-it-comes-with-a-thumper-that-actually-thumps",
+    "published_at": "2026-12-04T19:20:25.000Z",
+    "fingerprint": "23cd22585e572c8b66bb7c6daab5ab86ce6486d4",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "Pantone Picked Aqua Splash for 2027. These 5 Designs Show the Range of Blue-Green",
+    "link": "https://www.yankodesign.com/2026/12/04/pantone-picked-aqua-splash-for-2027-these-5-designs-show-the-range-of-blue-green/?utm_source=rss&utm_medium=rss&utm_campaign=pantone-picked-aqua-splash-for-2027-these-5-designs-show-the-range-of-blue-green",
+    "published_at": "2026-12-04T17:20:40.000Z",
+    "fingerprint": "000b0382c5e22f75fc52f12ee4dd9e9e56cdacbc",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Spaghetti all'Assassina, la pasta ribelle di Bari alla conquista del mondo",
+    "link": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/03/spaghetti-allassassina-la-pasta-ribelle-di-bari-alla-conquista-del-mondo_25c43ef0-61c4-4846-b95a-74183ccaa4e8.html",
+    "published_at": "2026-12-04T16:18:08.000Z",
+    "fingerprint": "e71c4626c509d12c3e1cfc12c828b894d66bf4c6",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "bjarke ingels group wins competition to design new sant’anselmo church in rome",
+    "link": "https://www.designboom.com/architecture/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura/",
+    "published_at": "2026-12-04T15:00:54.000Z",
+    "fingerprint": "2740e465ebb43da90233e27cf7020afb41f8a7e8",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Il mondo senza pace, il clima impazzito e Antonelli nel PHOTOANSA 2026",
+    "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/04/il-mondo-senza-pace-il-clima-impazzito-e-antonelli-nel-photoansa-2026_a7845f8e-da2b-49b6-83c3-0ad34cb98cfd.html",
+    "published_at": "2026-12-04T14:50:16.000Z",
+    "fingerprint": "1002f547ffaf52ee41d6f20df8499cd4cd92c4df",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "10 Stocking Stuffers Under $50 That Fix Everyday Annoyances",
+    "link": "https://www.yankodesign.com/2026/12/04/10-stocking-stuffers-under-50-that-fix-everyday-annoyances/?utm_source=rss&utm_medium=rss&utm_campaign=10-stocking-stuffers-under-50-that-fix-everyday-annoyances",
+    "published_at": "2026-12-04T12:40:58.000Z",
+    "fingerprint": "8cf14af9b3ba3018feb25ce0c551d0d65f457cc0",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "PICO Space Pro XR Headset Keeps Its Main Processor Off Your Head",
+    "link": "https://www.yankodesign.com/2026/12/04/pico-space-pro-xr-headset-keeps-its-main-processor-off-your-head/?utm_source=rss&utm_medium=rss&utm_campaign=pico-space-pro-xr-headset-keeps-its-main-processor-off-your-head",
+    "published_at": "2026-12-04T11:07:22.000Z",
+    "fingerprint": "72b337c26df2a8cc5f7a5562723596e53149955d",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "robotics, mobility, and spatial design find common ground at hongik university’s graduation exhibition",
+    "link": "https://www.designboom.com/design/hongik-university-design-graduation-exhibition/",
+    "published_at": "2026-12-04T11:00:20.000Z",
+    "fingerprint": "ea058a84b025f2b750249e18c19471d614c4d044",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "OMA designs yeonhoji media art gallery around former reservoir in south korea",
+    "link": "https://www.designboom.com/architecture/oma-yeonhoji-media-art-gallery-former-reservoir-south-korea-chris-van-duijn/",
+    "published_at": "2026-12-04T10:40:17.000Z",
+    "fingerprint": "6b8990681e66cfa6cd5c81fb5d718d12032e5b2b",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "A Monsoon Under Glass, Without the Drive Across Oman",
+    "link": "https://www.yankodesign.com/2026/12/04/a-monsoon-under-glass-without-the-drive-across-oman/?utm_source=rss&utm_medium=rss&utm_campaign=a-monsoon-under-glass-without-the-drive-across-oman",
+    "published_at": "2026-12-04T10:15:16.000Z",
+    "fingerprint": "b81b4e6f1d8355d1d5d4142f1dc026154994ab6e",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
     "title": "Meloni incalza von der Leyen: 'Serve un bilancio Ue equilibrato'",
     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/03/meloni-riceve-von-der-leyen-serve-un-accordo-equilibrato-sul-bilancio_4aa4e48f-5900-4697-8e4f-874439aee3d7.html",
     "published_at": "2026-12-04T04:45:59.000Z",
@@ -104,6 +272,22 @@
     "micro_judgment": null
   },
   {
+    "source": "Product Hunt",
+    "title": "Deskora",
+    "link": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
+    "published_at": "2026-12-03T16:09:41.000Z",
+    "fingerprint": "33104ad892cde2f6a1928db0b8e569eaba2535a1",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Padistry",
+    "link": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
+    "published_at": "2026-12-03T15:31:12.000Z",
+    "fingerprint": "9fb7abf6aefb2d0f60ed950036dd264b270a9b7c",
+    "micro_judgment": null
+  },
+  {
     "source": "Designboom",
     "title": "salvaged ethiopian taxi becomes a double-sided cinema at art basel miami beach",
     "link": "https://www.designboom.com/art/salvaged-ethiopian-taxi-becomes-a-double-sided-cinema-at-art-basel-miami-beach/",
@@ -117,6 +301,14 @@
     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/03/lagarde-serve-unione-di-bilancio-ue-nella-difesa-andare-oltre-i-400-miliardi_0dde953f-60cf-4ea8-b35c-f15c105cc8d4.html",
     "published_at": "2026-12-03T12:10:16.000Z",
     "fingerprint": "f8e722e9171142f2ea105936edc4067f60690644",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Daymoon",
+    "link": "https://www.producthunt.com/products/daymoon",
+    "published_at": "2026-12-03T12:03:12.000Z",
+    "fingerprint": "fb5a5e81d4bcef4c7e88d9239206d6f753ebd05a",
     "micro_judgment": null
   },
   {
@@ -344,6 +536,14 @@
     "micro_judgment": null
   },
   {
+    "source": "Product Hunt",
+    "title": "DockDoor Pro",
+    "link": "https://www.producthunt.com/products/dockdoor-pro",
+    "published_at": "2026-12-02T02:03:22.000Z",
+    "fingerprint": "fba9fffe44f3d46a9b0b72914d05efac2d10e73c",
+    "micro_judgment": null
+  },
+  {
     "source": "Yanko Design",
     "title": "Childhood Building Blocks Inspire a Modular Cork Furniture Collection for Adults.",
     "link": "https://www.yankodesign.com/2026/12/01/childhood-building-blocks-inspire-a-modular-cork-furniture-collection-for-adults/?utm_source=rss&utm_medium=rss&utm_campaign=childhood-building-blocks-inspire-a-modular-cork-furniture-collection-for-adults",
@@ -529,6 +729,14 @@
   },
   {
     "source": "Product Hunt",
+    "title": "Excalideo",
+    "link": "https://www.producthunt.com/products/excalideo",
+    "published_at": "2026-11-30T23:47:54.000Z",
+    "fingerprint": "523d510335173036416917d4e1c060379a0bd2fd",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
     "title": "Tally",
     "link": "https://www.producthunt.com/products/tally-15",
     "published_at": "2026-11-30T20:58:52.000Z",
@@ -581,6 +789,14 @@
     "link": "https://www.producthunt.com/products/reckon-2",
     "published_at": "2026-11-30T14:30:52.000Z",
     "fingerprint": "c953ac49ed3c2859b948bbfc1416111dc2358328",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Backup Atlas",
+    "link": "https://www.producthunt.com/products/backup-atlas",
+    "published_at": "2026-11-30T13:47:35.000Z",
+    "fingerprint": "fc154af27e7c7687cac3d5e766be386575ef45b0",
     "micro_judgment": null
   },
   {
@@ -1757,6 +1973,14 @@
     "link": "https://www.producthunt.com/products/spikely",
     "published_at": "2026-11-21T10:04:50.000Z",
     "fingerprint": "3858412022bd4873374b5ac3f26bd7d610635d2f",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "posy",
+    "link": "https://www.producthunt.com/products/posy-3",
+    "published_at": "2026-11-21T09:48:14.000Z",
+    "fingerprint": "7b95286c92cdfb151507d9e465d7ce603450520f",
     "micro_judgment": null
   },
   {
@@ -4608,6 +4832,14 @@
     "micro_judgment": null
   },
   {
+    "source": "Product Hunt",
+    "title": "Mikama for Stripe",
+    "link": "https://www.producthunt.com/products/mikama-for-stripe",
+    "published_at": "2026-11-04T16:09:56.000Z",
+    "fingerprint": "3918bd09dfb428dbbf32565f3dc55f3d75928faa",
+    "micro_judgment": null
+  },
+  {
     "source": "Yanko Design",
     "title": "Peak Design’s Charging Station Folds Flat to Charge Two Phones",
     "link": "https://www.yankodesign.com/2026/11/04/peak-designs-charging-station-folds-flat-to-charge-two-phones/?utm_source=rss&utm_medium=rss&utm_campaign=peak-designs-charging-station-folds-flat-to-charge-two-phones",
@@ -4845,6 +5077,14 @@
     "link": "https://www.producthunt.com/products/curlr",
     "published_at": "2026-11-03T12:53:21.000Z",
     "fingerprint": "50a424ffc224e9a5831817ad52e69858cf5c1f82",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "SoduWork",
+    "link": "https://www.producthunt.com/products/soduwork",
+    "published_at": "2026-11-03T11:31:14.000Z",
+    "fingerprint": "dedb6668918c8afb707814d5b01dcddbf58af877",
     "micro_judgment": null
   },
   {
@@ -21061,6 +21301,14 @@
     "link": "https://www.designboom.com/art/afterlife-salvaged-stained-glass-burned-porsche-ben-tuna-cars-church-windows/",
     "published_at": "2026-07-03T01:30:58.000Z",
     "fingerprint": "5a098d95dda1c69808f3852101e2f728fc4b7c96",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Otari by Mozilla AI",
+    "link": "https://www.producthunt.com/products/mozilla-ai",
+    "published_at": "2026-07-02T13:33:06.000Z",
+    "fingerprint": "46094305124001a4a15cf2d6fce3b20f11c1c5ab",
     "micro_judgment": null
   },
   {
