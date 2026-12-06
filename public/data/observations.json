@@ -1,6 +1,78 @@
 [
   {
     "source": "ANSA",
+    "title": "Bozza condono, silenzio-assenso anche con vincoli paesaggistici",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_282e2161-5ae4-4273-ba35-b6e5e7660f19.html",
+    "published_at": "2026-12-06T14:14:08.000Z",
+    "fingerprint": "d01003a683f5fbe80bf2616491cb798c508fde9c",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Ladispoli, donna uccisa a coltellate in casa: fermato il figlio",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/ladispoli-donna-uccisa-a-coltellate-in-casa-fermato-il-figlio_721316df-564a-4e07-b563-7eea46995a95.html",
+    "published_at": "2026-12-06T13:04:40.000Z",
+    "fingerprint": "2cbb1e7bb5cefbbec7470f1bc15967bec16f278c",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Squalo attacca un surfista in Australia, ritrovati resti umani",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/06/squalo-attacca-un-surfista-in-australia-ritrovati-resti-umani_ba1c5505-25ff-4d02-85b5-d1ec42a4e9ab.html",
+    "published_at": "2026-12-06T10:18:45.000Z",
+    "fingerprint": "f6166a3ad381467008760097fea89033b0433b7b",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+    "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+    "published_at": "2026-12-06T06:12:48.000Z",
+    "fingerprint": "a82b34aab712bbdbd3b1d14198cf0bf463db330c",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "link": "https://ghollbeck.github.io/claude-coke-blog/",
+    "published_at": "2026-12-06T00:06:27.000Z",
+    "fingerprint": "60eaa89fb6613153658c76175b8d39531100bb9c",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "The need for at least a third mobile OS option",
+    "link": "https://blog.ovalerio.net/archives/3359",
+    "published_at": "2026-12-05T19:30:07.000Z",
+    "fingerprint": "cd0d16d4e5ec769bff43cb7371d6d41f45cacefe",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "oscar-winning production designer patrice vermette on dune: part three, carlo scarpa, and ornithopters",
+    "link": "https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three/",
+    "published_at": "2026-12-05T15:45:02.000Z",
+    "fingerprint": "e90721da9b0cc01514469d57b3193d81a5fd37b4",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "5 AI Desk Gadgets You Can Reprogram Without Code",
+    "link": "https://www.yankodesign.com/2026/12/05/5-ai-desk-gadgets-you-can-reprogram-without-code/?utm_source=rss&utm_medium=rss&utm_campaign=5-ai-desk-gadgets-you-can-reprogram-without-code",
+    "published_at": "2026-12-05T14:20:25.000Z",
+    "fingerprint": "de7d52d5cab6b57dce037d28c308a25330b3461f",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Beatrice Venezi: 'Guardo avanti, a guardare indietro ci pensano gli avvocati'",
+    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/05/beatrice-venezi-guardo-avanti-a-guardare-indietro-ci-pensano-gli-avvocati_e8938bdb-6f4f-4fc8-8c46-dc0d4ff48f55.html",
+    "published_at": "2026-12-05T14:12:04.000Z",
+    "fingerprint": "74195eb97e1aa11955d32c07e25a5ae8db3d51ab",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
     "title": "Il richiamo dell'Agenzia nazionale: 'Rafforzare i sistemi digitali protetti da crittografia'",
     "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/05/il-richiamo-dellagenzia-nazionale-rafforzare-i-sistemi-digitali-protetti-da-crittografia_10c0c52a-9a8a-4d5f-8934-d6c6e021ad2b.html",
     "published_at": "2026-12-05T14:03:19.000Z",
@@ -293,6 +365,14 @@
     "link": "https://www.designboom.com/art/salvaged-ethiopian-taxi-becomes-a-double-sided-cinema-at-art-basel-miami-beach/",
     "published_at": "2026-12-03T14:51:00.000Z",
     "fingerprint": "87d715541132536a5684985794e3fa5e8fefe23a",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Taonest",
+    "link": "https://www.producthunt.com/products/taonest",
+    "published_at": "2026-12-03T13:29:18.000Z",
+    "fingerprint": "47281e30adf6d26e47c6ef4f65d4c6d7ca772c46",
     "micro_judgment": null
   },
   {
@@ -672,6 +752,14 @@
     "micro_judgment": null
   },
   {
+    "source": "Product Hunt",
+    "title": "2026 Year in Code",
+    "link": "https://www.producthunt.com/products/2026-year-in-code",
+    "published_at": "2026-12-01T12:02:21.000Z",
+    "fingerprint": "79cc28e970da89dac4b0adefa29a50af7803a4a8",
+    "micro_judgment": null
+  },
+  {
     "source": "Designboom",
     "title": "designboom readers mark 2026: meet 36 nominees in architecture, art, design & technology",
     "link": "https://www.designboom.com/design/designboom-readers-mark-2026-meet-36-nominees-in-architecture-art-design-technology/",
@@ -800,6 +888,14 @@
     "micro_judgment": null
   },
   {
+    "source": "Product Hunt",
+    "title": "the kluc",
+    "link": "https://www.producthunt.com/products/the-kluc",
+    "published_at": "2026-11-30T13:39:12.000Z",
+    "fingerprint": "b4daabd8cad23820cc84e46e11abf6f5857e7e60",
+    "micro_judgment": null
+  },
+  {
     "source": "Hacker News · frontpage",
     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
     "link": "https://github.com/QuixiAI/nvdriver",
@@ -925,6 +1021,14 @@
     "link": "https://github.com/petabyt/clanker-rkqemu",
     "published_at": "2026-11-29T04:52:21.000Z",
     "fingerprint": "b268c2900665e4cad19119a2693fcb4474a1e823",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Where Did I Go? Travel Recap",
+    "link": "https://www.producthunt.com/products/where-did-i-go-travel-recap",
+    "published_at": "2026-11-29T04:23:11.000Z",
+    "fingerprint": "71e998edee16e1eba1bb4197315f6572e2b4f9b8",
     "micro_judgment": null
   },
   {
