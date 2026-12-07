@@ -1,5 +1,109 @@
 [
   {
+    "source": "Hacker News · frontpage",
+    "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+    "link": "https://arxiv.org/abs/2612.07426",
+    "published_at": "2026-12-07T16:26:54.000Z",
+    "fingerprint": "6fc65045a4f2b83e81ac41a2c0037d2890220c3e",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "A Tiny Camper With a Real Bed and a Hidden Kitchen",
+    "link": "https://www.yankodesign.com/2026/12/07/a-tiny-camper-with-a-real-bed-and-a-hidden-kitchen/?utm_source=rss&utm_medium=rss&utm_campaign=a-tiny-camper-with-a-real-bed-and-a-hidden-kitchen",
+    "published_at": "2026-12-07T16:20:23.000Z",
+    "fingerprint": "ae85d935ca5cfc64e3ac6a970fd2a688729eeaf4",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "FiiO BTR19 Amp Pairs a Volume Knob With a Round Touchscreen",
+    "link": "https://www.yankodesign.com/2026/12/07/fiio-btr19-amp-pairs-a-volume-knob-with-a-round-touchscreen/?utm_source=rss&utm_medium=rss&utm_campaign=fiio-btr19-amp-pairs-a-volume-knob-with-a-round-touchscreen",
+    "published_at": "2026-12-07T15:20:46.000Z",
+    "fingerprint": "33308ea8dbf618f8b4b4b2f210f3244e7687d8ac",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "published_at": "2026-12-07T15:19:41.000Z",
+    "fingerprint": "17f852031dc882991a5d06e40a600aa899af32fc",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Per la Terra solo l'asteroide è stato più disastroso degli esseri umani",
+    "link": "https://www.ansa.it/canale_scienza/notizie/terra_poli/2026/12/07/luomo-e-la-causa-secondo-declino-piu-rapido-della-vita-terrestre_89d143ff-e3e4-4c1a-b90e-09826de6c9e9.html",
+    "published_at": "2026-12-07T15:03:43.000Z",
+    "fingerprint": "df7861e324eafbc977b1e6959a9b975c72f6a251",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Materia-UI: A Final Fantasy VII UI component library",
+    "link": "https://www.materia-ui.com/",
+    "published_at": "2026-12-07T14:32:15.000Z",
+    "fingerprint": "9c5bf308c6ec16cbd545c89738105609997ec43b",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+    "link": "https://news.ycombinator.com/item?id=50795410",
+    "published_at": "2026-12-07T14:06:55.000Z",
+    "fingerprint": "f835ea5aac69322bcd07a256608da4239736f06d",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "The Flattening of Culture Enters the A.I. Era",
+    "link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+    "published_at": "2026-12-07T13:37:15.000Z",
+    "fingerprint": "3fbd3034ee7f80a24250d9e36a4c4f8c51d1414c",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "The smooth 4D Poincaré conjecture is false",
+    "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+    "published_at": "2026-12-07T11:53:21.000Z",
+    "fingerprint": "481c266f105f75addfe714ee110cc978cffad368",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "giant face of a total stranger floats above tokyo, and it could belong to anyone",
+    "link": "https://www.designboom.com/art/giant-face-total-stranger-tokyo-anyone-masayume-me-mouthplustwo-haruka-kojin/",
+    "published_at": "2026-12-07T08:45:21.000Z",
+    "fingerprint": "ea8b653c620e6ae05bf00f80fa06ecc9c0987cfb",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "heated glass molds around collected natural stones in michal ben david’s vessel series",
+    "link": "https://www.designboom.com/design/heated-glass-collected-natural-stones-michal-ben-david-vessel-series/",
+    "published_at": "2026-12-06T21:35:30.000Z",
+    "fingerprint": "ea90bdf6cd0c49a37278874a3b5eef70bd5cddff",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "Nubeo’s limited-edition Atari 7800 watch turns a joystick into a seconds hand",
+    "link": "https://www.yankodesign.com/2026/12/06/nubeos-limited-edition-atari-7800-watch-turns-a-joystick-into-a-seconds-hand/?utm_source=rss&utm_medium=rss&utm_campaign=nubeos-limited-edition-atari-7800-watch-turns-a-joystick-into-a-seconds-hand",
+    "published_at": "2026-12-06T18:20:16.000Z",
+    "fingerprint": "7fa6fefb75ff4364da29957b21e8f67a33cb646c",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "OpenBase by Afterfault",
+    "link": "https://www.producthunt.com/products/openbase-by-afterfault",
+    "published_at": "2026-12-06T16:56:30.000Z",
+    "fingerprint": "100d4aefeb1537bd5e4735c3417b7ddfe4ea0459",
+    "micro_judgment": null
+  },
+  {
     "source": "ANSA",
     "title": "Bozza condono, silenzio-assenso anche con vincoli paesaggistici",
     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_282e2161-5ae4-4273-ba35-b6e5e7660f19.html",
@@ -197,6 +301,14 @@
     "link": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/04/il-mondo-senza-pace-il-clima-impazzito-e-antonelli-nel-photoansa-2026_a7845f8e-da2b-49b6-83c3-0ad34cb98cfd.html",
     "published_at": "2026-12-04T14:50:16.000Z",
     "fingerprint": "1002f547ffaf52ee41d6f20df8499cd4cd92c4df",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "La ricerca di Google è sempre più IA, ora naviga da sola sul web",
+    "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/04/google-espande-la-funzione-auto-browse-di-chrome-lia-naviga-da-sola-sul_f868d7e8-f9fe-49d3-b5fa-30f5bb64d528.html",
+    "published_at": "2026-12-04T13:00:33.000Z",
+    "fingerprint": "effe4600c1930bc965c47188ed056909b33f6210",
     "micro_judgment": null
   },
   {
@@ -624,6 +736,14 @@
     "micro_judgment": null
   },
   {
+    "source": "Product Hunt",
+    "title": "Cruise",
+    "link": "https://www.producthunt.com/products/cruise-2",
+    "published_at": "2026-12-02T01:21:03.000Z",
+    "fingerprint": "71f9cc7cdbc77bb0b99412f48e8a58f048ffab02",
+    "micro_judgment": null
+  },
+  {
     "source": "Yanko Design",
     "title": "Childhood Building Blocks Inspire a Modular Cork Furniture Collection for Adults.",
     "link": "https://www.yankodesign.com/2026/12/01/childhood-building-blocks-inspire-a-modular-cork-furniture-collection-for-adults/?utm_source=rss&utm_medium=rss&utm_campaign=childhood-building-blocks-inspire-a-modular-cork-furniture-collection-for-adults",
@@ -1029,6 +1149,14 @@
     "link": "https://www.producthunt.com/products/where-did-i-go-travel-recap",
     "published_at": "2026-11-29T04:23:11.000Z",
     "fingerprint": "71e998edee16e1eba1bb4197315f6572e2b4f9b8",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "OpenPencil",
+    "link": "https://www.producthunt.com/products/openpencil-2",
+    "published_at": "2026-11-29T01:07:16.000Z",
+    "fingerprint": "0d27e36ac7ef043dc5a93d38de9050135326d7d8",
     "micro_judgment": null
   },
   {
