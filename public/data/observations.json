@@ -1,5 +1,101 @@
 [
   {
+    "source": "ANSA",
+    "title": "Le 100 donne più potenti al mondo, Meloni sul podio con Takaichi e von der Leyen",
+    "link": "https://www.ansa.it/donne/notizie/2026/12/08/forbes-la-premier-giapponese-e-la-donna-piu-potente-del-mondo.-meloni-terza_d5127bb7-df4c-4a7c-96e9-7627fe163dbc.html",
+    "published_at": "2026-12-08T16:27:22.000Z",
+    "fingerprint": "e1b2cd0bc3dfea4fb84c7c6e44642927c444c090",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Muse, l'agente IA personale di Meta",
+    "link": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/07/arriva-in-italia-muse-lagente-ia-personale-di-meta_d0db80a1-b98e-451e-aae4-b7654a7f8396.html",
+    "published_at": "2026-12-08T14:38:09.000Z",
+    "fingerprint": "c5d6bf0272b6df0a772166ae89d7471f65cb4119",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Reagisce a una rapina e viene ucciso, caccia all'uomo nel Napoletano",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/reagisce-a-rapina-e-viene-ucciso-caccia-alluomo-nel-napoletano_f44c60de-af70-4ce6-acce-fdc8784afd68.html",
+    "published_at": "2026-12-08T13:51:06.000Z",
+    "fingerprint": "558d9616de217920e9de7d640600681b45e6a643",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Contestazione dei pro-Pal in piazza Scala, La Russa: 'Solidarietà a Segre, la sua voce merita rispetto ed ascolto'",
+    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/07/alla-scala-incasso-record-di-otello-in-piazza-contestano-liliana-segre_fbf522c0-5140-4cac-859d-5ff9e6236e4d.html",
+    "published_at": "2026-12-08T12:47:39.000Z",
+    "fingerprint": "9eb54e474631eb2c89f9bf90e2c6358ec53e6cfe",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "morpholio trace ultra brings hand drawing back to the center of digital design",
+    "link": "https://www.designboom.com/technology/morpholio-trace-ultra-freehand-sketching-technical-design/",
+    "published_at": "2026-12-08T11:00:32.000Z",
+    "fingerprint": "e3b554a271d376fac2b06dfc559bd189c4f30a28",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Scatta la sorveglianza Ue sui servizi cloud di Amazon e Microsoft",
+    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/scatta-la-sorveglianza-ue-sui-servizi-cloud-di-amazon-e-microsoft_cb4aac28-deaf-4544-bf04-b244902ca635.html",
+    "published_at": "2026-12-08T08:31:55.000Z",
+    "fingerprint": "4b3694e56fbeb4829126b6c4fc914c65e8fe0636",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "art takes over andaz miami beach with reisinger’s pink drapery and REEFLINE choreography",
+    "link": "https://www.designboom.com/art/andaz-miami-beach-andres-reisingers-pink-reefline-choreography-subodh-kerkar/",
+    "published_at": "2026-12-08T07:15:53.000Z",
+    "fingerprint": "d366abcb41cc6fa1e28a23868bc6b04eefa5b832",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "catch modular lighting system is held together by one small wooden connector",
+    "link": "https://www.designboom.com/design/catch-modular-lighting-system-one-small-wooden-connector-asaf-weinbroom/",
+    "published_at": "2026-12-08T02:45:07.000Z",
+    "fingerprint": "369853bc14072c295c1ec560e64f188666426be4",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "MagicOS by Magic Patterns",
+    "link": "https://www.producthunt.com/products/magicpatterns",
+    "published_at": "2026-12-07T21:22:37.000Z",
+    "fingerprint": "90f11acd7a8a5e665632718719b5b1b191d72cbc",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "Your childhood Hot Wheels just became a $250 chronograph",
+    "link": "https://www.yankodesign.com/2026/12/07/your-childhood-hot-wheels-just-became-a-250-chronograph/?utm_source=rss&utm_medium=rss&utm_campaign=your-childhood-hot-wheels-just-became-a-250-chronograph",
+    "published_at": "2026-12-07T20:20:50.000Z",
+    "fingerprint": "d4613ed7410434d3af9ca336a72b25a4b7439bd2",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "link": "https://cohere.com/blog/transcribe-2",
+    "published_at": "2026-12-07T19:49:54.000Z",
+    "fingerprint": "c26470914fc1de5f907a714b9a798d1a1765d74f",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Aux Browser",
+    "link": "https://www.producthunt.com/products/aux-browser",
+    "published_at": "2026-12-07T17:42:50.000Z",
+    "fingerprint": "231a475c325f96ad10b719b366a88ffb7efcf5ca",
+    "micro_judgment": null
+  },
+  {
     "source": "Hacker News · frontpage",
     "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
     "link": "https://arxiv.org/abs/2612.07426",
@@ -29,6 +125,14 @@
     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
     "published_at": "2026-12-07T15:19:41.000Z",
     "fingerprint": "17f852031dc882991a5d06e40a600aa899af32fc",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "redu.cloud Sandboxes",
+    "link": "https://www.producthunt.com/products/redu-cloud",
+    "published_at": "2026-12-07T15:18:42.000Z",
+    "fingerprint": "3ad2871b67f5907feb792ddd9bde7b7c6f6d9712",
     "micro_judgment": null
   },
   {
@@ -77,6 +181,14 @@
     "link": "https://www.designboom.com/art/giant-face-total-stranger-tokyo-anyone-masayume-me-mouthplustwo-haruka-kojin/",
     "published_at": "2026-12-07T08:45:21.000Z",
     "fingerprint": "ea8b653c620e6ae05bf00f80fa06ecc9c0987cfb",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Offiz",
+    "link": "https://www.producthunt.com/products/offiz",
+    "published_at": "2026-12-07T00:49:30.000Z",
+    "fingerprint": "fed56f759dba130dd42acd9533ac1ad9dbd8e502",
     "micro_judgment": null
   },
   {
@@ -133,6 +245,14 @@
     "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
     "published_at": "2026-12-06T06:12:48.000Z",
     "fingerprint": "a82b34aab712bbdbd3b1d14198cf0bf463db330c",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Wakerig",
+    "link": "https://www.producthunt.com/products/wakerig",
+    "published_at": "2026-12-06T04:13:11.000Z",
+    "fingerprint": "c5ef51d91cbc356d6032fc7b08e0bc311a579367",
     "micro_judgment": null
   },
   {
@@ -229,6 +349,14 @@
     "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
     "published_at": "2026-12-05T06:44:19.000Z",
     "fingerprint": "fa9d06f78d94feb873050b364a1bc3e7de934986",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Andromeda Surgical",
+    "link": "https://www.producthunt.com/products/andromeda-surgical",
+    "published_at": "2026-12-05T05:08:58.000Z",
+    "fingerprint": "d03702c2d89d629575c70c634b4bb1a56678e92b",
     "micro_judgment": null
   },
   {
@@ -621,6 +749,14 @@
     "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
     "published_at": "2026-12-02T20:28:54.000Z",
     "fingerprint": "37abc6f9ab39dad7abfba80af9c75839e10aa5ec",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Plooi",
+    "link": "https://www.producthunt.com/products/plooi",
+    "published_at": "2026-12-02T20:04:57.000Z",
+    "fingerprint": "ffd37965ac5db99cd5e952b0b7e3baa1970fa1ab",
     "micro_judgment": null
   },
   {
@@ -2253,6 +2389,14 @@
     "link": "http://ricapar.net/ClawDOS/",
     "published_at": "2026-11-21T05:38:01.000Z",
     "fingerprint": "6bed968227c776c0dde8f317b5a66b6be8bba5f6",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Skyflo",
+    "link": "https://www.producthunt.com/products/skyflo-ai",
+    "published_at": "2026-11-21T01:14:01.000Z",
+    "fingerprint": "234213d44d5f6b1dd2ab7f87a8137993dc6a21ce",
     "micro_judgment": null
   },
   {
