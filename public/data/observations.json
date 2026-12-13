@@ -1,5 +1,93 @@
 [
   {
+    "source": "ANSA",
+    "title": "Conte-Schlein,un vertice per chiarirsi su programma e prospettive",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html",
+    "published_at": "2026-12-13T19:39:02.000Z",
+    "fingerprint": "63aa7fd0008e3b17486fc5bef9d2bbf53a388fe8",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "La svolta di Israele: 'A Gaza una tragedia umana'. Varata la commissione sul 7 ottobre",
+    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/13/il-neo-ministro-israeliano-lapid-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_94665955-6fcd-4271-9d29-40596b8e398f.html",
+    "published_at": "2026-12-13T18:57:36.000Z",
+    "fingerprint": "07c99ba16f248b480db8d71c07b436ee7ee6d99e",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Il gip sull'omicidio di Riccardo Argint, 'da Gatti violenza incontrollata",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/il-16enne-riccardo-argint-ucciso-a-milano-david-gatti-deve-restare-in-carcere_07dc5ea2-7a5d-44ed-bed8-582432ec7a8c.html",
+    "published_at": "2026-12-13T18:32:51.000Z",
+    "fingerprint": "66dce4d79242abd1b3a79406b844cfe73b6841dc",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "ll Papa nomina i primi cardinali, dalla Curia a New York 7 porpore a febbraio",
+    "link": "https://www.ansa.it/vaticano/notizie/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_0c13c8ca-01d5-45c3-ad19-02b42146ef3a.html",
+    "published_at": "2026-12-13T16:57:31.000Z",
+    "fingerprint": "db4a9296061fccd3776a1d31f7ceac3640c0e33c",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "published_at": "2026-12-13T14:26:20.000Z",
+    "fingerprint": "8efcd35fa6fd86f8a595abc98a2687c2e6a1d471",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Disappearing White Christmas",
+    "link": "https://www.adriankrebs.ch/blog/white-christmas/",
+    "published_at": "2026-12-13T10:33:27.000Z",
+    "fingerprint": "3e0942f6552ed53a62699b2189bc4a3f3fe399a0",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "160 water-filled terracotta vessels on steel frames passively cool historic doha courtyard",
+    "link": "https://www.designboom.com/design/160-water-filled-terracotta-vessels-steel-frames-historic-doha-courtyard-cool-ing-pots-cruz-atelier/",
+    "published_at": "2026-12-13T08:45:39.000Z",
+    "fingerprint": "fe873c65781815646921d1f021569e55394bcf86",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Ask HN: What are you optimistic about?",
+    "link": "https://news.ycombinator.com/item?id=50872798",
+    "published_at": "2026-12-13T04:16:47.000Z",
+    "fingerprint": "ded31c091759c94ac1463d503a739b10cd0567ed",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "5 Thoughtful Christmas Gifts and Design Finds you’ll want to keep for yourself",
+    "link": "https://www.yankodesign.com/2026/12/12/5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself/?utm_source=rss&utm_medium=rss&utm_campaign=5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself",
+    "published_at": "2026-12-13T02:45:28.000Z",
+    "fingerprint": "04722830a928f5a83dfd114368667d6aa55b9dfa",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "The extended Riemann hypothesis",
+    "link": "https://math.mit.edu/~drew/erh/",
+    "published_at": "2026-12-12T22:48:46.000Z",
+    "fingerprint": "91e204e2619e2c84888f2dc020c20a30a2c32649",
+    "micro_judgment": null
+  },
+  {
+    "source": "Yanko Design",
+    "title": "These leaf-patterned speakers make home audio part of the decor",
+    "link": "https://www.yankodesign.com/2026/12/12/these-leaf-patterned-speakers-make-home-audio-part-of-the-decor/?utm_source=rss&utm_medium=rss&utm_campaign=these-leaf-patterned-speakers-make-home-audio-part-of-the-decor",
+    "published_at": "2026-12-12T21:45:47.000Z",
+    "fingerprint": "beadbadd969cb9377d0c0e629dfd7c623c9c6809",
+    "micro_judgment": null
+  },
+  {
     "source": "Yanko Design",
     "title": "This Concrete Rollerball Pen Brings a Touch of Architecture to Your Writing",
     "link": "https://www.yankodesign.com/2026/12/12/this-concrete-rollerball-pen-brings-a-touch-of-architecture-to-your-writing/?utm_source=rss&utm_medium=rss&utm_campaign=this-concrete-rollerball-pen-brings-a-touch-of-architecture-to-your-writing",
@@ -585,6 +673,22 @@
   },
   {
     "source": "Product Hunt",
+    "title": "WorkTada",
+    "link": "https://www.producthunt.com/products/worktada",
+    "published_at": "2026-12-08T01:52:30.000Z",
+    "fingerprint": "9e66f95a8cba0464061373153456df7bfeb4d86d",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Matter Mail",
+    "link": "https://www.producthunt.com/products/matter-mail",
+    "published_at": "2026-12-07T22:59:33.000Z",
+    "fingerprint": "615215c37db4c3311576498050d3d65952e667e0",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
     "title": "MagicOS by Magic Patterns",
     "link": "https://www.producthunt.com/products/magicpatterns",
     "published_at": "2026-12-07T21:22:37.000Z",
@@ -1008,6 +1112,14 @@
     "micro_judgment": null
   },
   {
+    "source": "Product Hunt",
+    "title": "ArtifactKit",
+    "link": "https://www.producthunt.com/products/artifactkit",
+    "published_at": "2026-12-04T11:51:13.000Z",
+    "fingerprint": "c3f678c4819878c4fca17c0174c53cc9baee1739",
+    "micro_judgment": null
+  },
+  {
     "source": "Yanko Design",
     "title": "PICO Space Pro XR Headset Keeps Its Main Processor Off Your Head",
     "link": "https://www.yankodesign.com/2026/12/04/pico-space-pro-xr-headset-keeps-its-main-processor-off-your-head/?utm_source=rss&utm_medium=rss&utm_campaign=pico-space-pro-xr-headset-keeps-its-main-processor-off-your-head",
@@ -1037,6 +1149,14 @@
     "link": "https://www.yankodesign.com/2026/12/04/a-monsoon-under-glass-without-the-drive-across-oman/?utm_source=rss&utm_medium=rss&utm_campaign=a-monsoon-under-glass-without-the-drive-across-oman",
     "published_at": "2026-12-04T10:15:16.000Z",
     "fingerprint": "b81b4e6f1d8355d1d5d4142f1dc026154994ab6e",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Quite Handy",
+    "link": "https://www.producthunt.com/products/quite-handy",
+    "published_at": "2026-12-04T08:20:17.000Z",
+    "fingerprint": "53ccc76ad51ac5da8aa3ccd3005776fff0b0c363",
     "micro_judgment": null
   },
   {
@@ -2021,6 +2141,14 @@
     "link": "https://www.yankodesign.com/2026/11/27/nosiboo-zigg-is-a-bat-night-light-that-quietly-tucks-itself-in/?utm_source=rss&utm_medium=rss&utm_campaign=nosiboo-zigg-is-a-bat-night-light-that-quietly-tucks-itself-in",
     "published_at": "2026-11-27T21:30:14.000Z",
     "fingerprint": "96476da3129b147710ae2f35626aa690860a3f32",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Treehouse",
+    "link": "https://www.producthunt.com/products/treehouse-2",
+    "published_at": "2026-11-27T21:12:58.000Z",
+    "fingerprint": "818e5c688cfa5fea3b4341de1289dcccc60a310e",
     "micro_judgment": null
   },
   {
@@ -4333,6 +4461,14 @@
     "link": "https://www.yankodesign.com/2026/11/12/this-phone-wrist-strap-doubles-as-a-60w-usb-c-cable/?utm_source=rss&utm_medium=rss&utm_campaign=this-phone-wrist-strap-doubles-as-a-60w-usb-c-cable",
     "published_at": "2026-11-12T15:20:07.000Z",
     "fingerprint": "a3adb3677cae47cb7ce5700448245fbdf5b1d15a",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Wormhole",
+    "link": "https://www.producthunt.com/products/wormhole-2",
+    "published_at": "2026-11-12T14:18:41.000Z",
+    "fingerprint": "6379090528d62b157854f8d33f512ec52a00c9cd",
     "micro_judgment": null
   },
   {
