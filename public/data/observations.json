@@ -1,6 +1,94 @@
 [
   {
     "source": "ANSA",
+    "title": "L'Ue porta avanti l'infrazione all'Italia sulle 'case green'",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/lue-porta-avanti-linfrazione-allitalia-sulle-case-green-_33855b4c-8842-4155-a52f-a7bb2628758a.html",
+    "published_at": "2026-12-16T13:28:04.000Z",
+    "fingerprint": "a2c4a319656be9a60e1f271206af09d9d6f1857d",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "OpenAI: Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming/",
+    "published_at": "2026-12-16T13:05:07.000Z",
+    "fingerprint": "016e16a82834333eaea6c329b8687dfb25bf1295",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "banksy’s latest mural sends giant yellow smiley balloon floating above a city in ruins",
+    "link": "https://www.designboom.com/art/banksy-latest-mural-giant-yellow-smiley-balloon-city-ruins-newport/",
+    "published_at": "2026-12-16T11:57:48.000Z",
+    "fingerprint": "ff9c1e6fa887affad5954303923636993b1754a6",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Salvini riapre il fronte Ucraina: 'Chiederò di non inviare più armi'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/16/salvini-chiedero-di-non-inviare-piu-armi-allucraina_574cf5d3-1c19-4f65-95fc-b271d50c5aa4.html",
+    "published_at": "2026-12-16T11:56:20.000Z",
+    "fingerprint": "cf21f6ea734bdbbe9c60ea3980b931f3cd848fd2",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "bipod’s kelvin thermal bottle turns space-grade science into aesthetic rebellion",
+    "link": "https://www.designboom.com/design/bipod-kelvin-thermal-bottle/",
+    "published_at": "2026-12-16T11:00:40.000Z",
+    "fingerprint": "a517d6cc72c5dd4ec1a49f74a62fa396e113207b",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Adusbef, sul pranzo di Natale si abbatte una stangata da 100 milioni di euro",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/16/adusbef-sul-pranzo-di-natale-si-abbatte-una-stangata-da-100-milioni-di-euro_4d18744c-7912-42e7-8318-8402e95de146.html",
+    "published_at": "2026-12-16T10:15:51.000Z",
+    "fingerprint": "333a812a06c5d63c9059c679b2d16dfa2d05c72a",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "stone, steel, wood how italian design is turning the kitchen island into monolithic sculpture",
+    "link": "https://www.designboom.com/design/arclinea-kora-kitchen-italian-design/",
+    "published_at": "2026-12-16T09:05:26.000Z",
+    "fingerprint": "ecde74ae70ec131a1b722d66c831021bcd25ad58",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "designboom listens: daily tous les jours finds rhythm in connection",
+    "link": "https://www.designboom.com/design/designboom-listens-daily-tous-les-jours-rhythm-connection-interview/",
+    "published_at": "2026-12-16T08:45:26.000Z",
+    "fingerprint": "2d49b9e4dd510c17f963613da84d90baf76a8ffd",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "ujizono architects uses curved timber partition and fabric curtains to zone kyoto residence",
+    "link": "https://www.designboom.com/architecture/ujizono-architects-curved-timber-partition-fabric-curtains-kyoto-residence-sugi-house/",
+    "published_at": "2026-12-16T07:15:15.000Z",
+    "fingerprint": "9354209c1cdee7a28d5dc2808fd1db9473e23753",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Opendive",
+    "link": "https://www.producthunt.com/products/opendive-2",
+    "published_at": "2026-12-16T04:42:39.000Z",
+    "fingerprint": "8727098189d6380cfb68b8d354ee0b3e5ce1c4e9",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "SpY’s permanent kinetic sculpture contrasts rotating geometry with historic stone church in france",
+    "link": "https://www.designboom.com/art/spy-permanent-kinetic-sculpture-rotating-geometry-historic-stone-church-france-iteration/",
+    "published_at": "2026-12-16T02:45:05.000Z",
+    "fingerprint": "c1c62a9b8281f94229e06ac5c96e92f5c5cad24d",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
     "title": "Trump scarica Zelensky: 'Non vuole l'accordo, deve dimettersi'",
     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
     "published_at": "2026-12-16T00:36:07.000Z",
@@ -85,6 +173,14 @@
     "link": "https://www.yankodesign.com/2026/12/15/smartcard-incognito-looks-like-a-credit-card-but-helps-find-your-wallet/?utm_source=rss&utm_medium=rss&utm_campaign=smartcard-incognito-looks-like-a-credit-card-but-helps-find-your-wallet",
     "published_at": "2026-12-15T11:07:39.000Z",
     "fingerprint": "eabee12970c9a6d2b1a934d3fcc8e4eb3eff8708",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Al Meyer impiantato sistema acustico su ragazzo sordo interamente sotto la pelle",
+    "link": "https://www.ansa.it/canale_saluteebenessere/notizie/ospedali_italiani/2026/12/15/al-meyer-impiantato-sistema-acustico-su-ragazzo-sordo-interamente-sotto-la-pelle_f48daee2-b2a9-43fe-bd8b-2f0f675afc48.html",
+    "published_at": "2026-12-15T09:22:22.000Z",
+    "fingerprint": "f66f93acd8a39f06a6828d9714aae74274ebe088",
     "micro_judgment": null
   },
   {
@@ -1477,6 +1573,14 @@
     "link": "https://www.producthunt.com/products/recallnor",
     "published_at": "2026-12-04T13:05:11.000Z",
     "fingerprint": "6b75bff89bfe1742054295d7b70cc024a8c21e49",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "SparrowCRM",
+    "link": "https://www.producthunt.com/products/sparrowcrm",
+    "published_at": "2026-12-04T13:04:37.000Z",
+    "fingerprint": "df40f0263cc3efb9e13c6f91923f543b170eb090",
     "micro_judgment": null
   },
   {
@@ -3445,6 +3549,14 @@
     "link": "https://www.yankodesign.com/2026/11/21/nc-band-2-tracks-your-cycle-overnight-without-a-screen/?utm_source=rss&utm_medium=rss&utm_campaign=nc-band-2-tracks-your-cycle-overnight-without-a-screen",
     "published_at": "2026-11-21T21:45:19.000Z",
     "fingerprint": "e6039eb45e488cb80130508c292b2f7a4c816bbe",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Final Call",
+    "link": "https://www.producthunt.com/products/final-call",
+    "published_at": "2026-11-21T18:17:34.000Z",
+    "fingerprint": "0be4e94515f92a8e604b4ecafeb84c33592a09d7",
     "micro_judgment": null
   },
   {
