@@ -1,6 +1,142 @@
 [
   {
     "source": "Designboom",
+    "title": "designboom readers mark 2026: meet the art winners voted by our community",
+    "link": "https://www.designboom.com/art/designboom-readers-mark-2026-art-winners/",
+    "published_at": "2026-12-18T10:55:16.000Z",
+    "fingerprint": "4d87842364f4b392c2b698e55e079bd9ef5c7db6",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Manovra: salta la stretta sugli acquisti di intelligenza artificiale della Pa",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-salta-la-stretta-sugli-acquisti-di-intelligenza-artificiale-della-pa_47a4f981-09c5-4de0-b106-07fedc154410.html",
+    "published_at": "2026-12-18T10:45:49.000Z",
+    "fingerprint": "612e74622254f7b9d8c6383306b5bf7dcfecfbe3",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Fonti Pd-M5s, 'contatti continui Schlein-Conte per giungere a una sintesi'",
+    "link": "https://www.ansa.it/sito/notizie/politica/2026/12/18/fonti-pd-m5s-contatti-continui-schlein-conte-per-giungere-a-una-sintesi_92a962ca-301d-4f67-b88c-e3ceaf730023.html",
+    "published_at": "2026-12-18T10:08:08.000Z",
+    "fingerprint": "74a3dfe6f3fdd13ae580f513fdf298d1f38430c7",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Ricchezza segue il Cap, nei quartieri ricchi 2,2% popolazione ma 18% del reddito",
+    "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/ricchezza-segue-il-cap-nei-quartieri-ricchi-22-popolazione-ma-18-del-reddito_e33e1e2d-a964-452e-abaa-f356d508025c.html",
+    "published_at": "2026-12-18T09:47:07.000Z",
+    "fingerprint": "bf9186e87e6b37fc354bd1c4570b8ce36b1ee64a",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Show HN: Linear Algebra book (with Lean proofs)",
+    "link": "https://math3.tamnd.com/read/a1/",
+    "published_at": "2026-12-18T09:42:33.000Z",
+    "fingerprint": "e81ee38f4de6a47afd81dee93488c39ccd35c9cc",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Finanza Margin call: cosa succede quando un investitore deve integrare le garanzie",
+    "link": "https://www.ansa.it/native/ansacom/2026/12/18/finanza-margin-call-cosa-succede-quando-un-investitore-deve-integrare-le-garanzie_693ee121-ff72-4c51-bd3e-fb0e5e55e937.html",
+    "published_at": "2026-12-18T07:52:46.000Z",
+    "fingerprint": "a1a26169ea5d5a0e55d5928a3ff6a63c94ecf0fd",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "L'impatto dell'IA sulla matematica è la scoperta dell'anno per Science",
+    "link": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/18/limpatto-dellia-sulla-matematica-e-la-scoperta-dellanno-per-science-_071735d3-c5ed-4aa3-b441-6ef7151fa80b.html",
+    "published_at": "2026-12-18T06:57:12.000Z",
+    "fingerprint": "cfcf24aa9af8f5331f132120a4aa87fbf2167409",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "PRIME PAGINE | Schiaffo a Trump sui file Epstein, il Congresso si ribella e annulla il veto",
+    "link": "https://www.ansa.it/sito/podcast/ansa_voice_daily/2026/12/18/prime-pagine-schiaffo-atrumpsui-file-epstein-il-congresso-si-ribella-e-annulla-il-veto_201bd63a-5202-406c-bab7-bcf44f353ea2.html",
+    "published_at": "2026-12-18T06:33:43.000Z",
+    "fingerprint": "c2d7e13c06ac424d876281c70e224e13de8d9ad6",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "link": "https://github.com/web-casa/divemakeup",
+    "published_at": "2026-12-18T05:30:04.000Z",
+    "fingerprint": "0d3486e56eea3ef9bc4f91ed577cdb32e7b743ce",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Spitball",
+    "link": "https://www.producthunt.com/products/spitball",
+    "published_at": "2026-12-18T05:07:35.000Z",
+    "fingerprint": "1d1c2257a78c68f48de76a0b039677a08302e764",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Drift: One Life",
+    "link": "https://www.producthunt.com/products/drift-one-life",
+    "published_at": "2026-12-18T02:41:46.000Z",
+    "fingerprint": "43fea1904becd6ee49d8f02ae8c7eefb583e9400",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "GCC, Clang and Rust string sorting is quadratically slow",
+    "link": "https://github.com/tczajka/slow-sort",
+    "published_at": "2026-12-18T02:14:33.000Z",
+    "fingerprint": "e88f841cffa7db0cef5628a59a8f45e9498b14b5",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "published_at": "2026-12-17T20:44:55.000Z",
+    "fingerprint": "6d306d527f4df38c1e5b6805f2466a206424e8f4",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "stepinside",
+    "link": "https://www.producthunt.com/products/stepinside",
+    "published_at": "2026-12-17T19:22:40.000Z",
+    "fingerprint": "26a59eb0e48244f6195417d38ec01ae370be6f94",
+    "micro_judgment": null
+  },
+  {
+    "source": "Hacker News · frontpage",
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "published_at": "2026-12-17T17:43:42.000Z",
+    "fingerprint": "15598658e65fb706c11341698f68c1d1f1130d39",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Shopping natalizio a Vienna tra botteghe storiche e atelier di design",
+    "link": "https://www.ansa.it/canale_viaggi/notizie/mondo/2026/12/17/shopping-natalizio-a-vienna-tra-botteghe-storiche-e-atelier-di-design_84cd79a7-43d6-40a5-830b-7f1a87193200.html",
+    "published_at": "2026-12-17T17:32:18.000Z",
+    "fingerprint": "3c6f294ff4cd6262b1075af34f1ffcd43633ab50",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "ulpaso",
+    "link": "https://www.producthunt.com/products/ulpaso-2",
+    "published_at": "2026-12-17T14:27:12.000Z",
+    "fingerprint": "bdbf2c4c88cbdf819ef69bf6267cf4dc3edfdd11",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
     "title": "designboom readers mark 2026: meet the technology winners voted by our community",
     "link": "https://www.designboom.com/technology/designboom-readers-mark-2026-technology-winners/",
     "published_at": "2026-12-17T11:25:54.000Z",
@@ -37,6 +173,14 @@
     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
     "published_at": "2026-12-17T08:47:42.000Z",
     "fingerprint": "ed34026a9307e0ead7e866489cc4be1379d22e6f",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "OpenQodex",
+    "link": "https://www.producthunt.com/products/openqodex",
+    "published_at": "2026-12-17T07:37:07.000Z",
+    "fingerprint": "f01a7141a6f8335b7b3463b956ccf6dda35c7aa0",
     "micro_judgment": null
   },
   {
@@ -357,6 +501,14 @@
     "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/15/scoperta-unenigmatica-struttura-ai-confini-del-sistema-solare-video_b3b8e32e-8c24-48ba-ae89-eaab2dfb2dac.html",
     "published_at": "2026-12-15T06:19:01.000Z",
     "fingerprint": "89d764e05b790a66e7b7416e84453b04f3a32eb1",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Wandeo",
+    "link": "https://www.producthunt.com/products/wandeo",
+    "published_at": "2026-12-15T02:46:41.000Z",
+    "fingerprint": "123a857f00b7cd841c5940bf3153b85c98e8dbff",
     "micro_judgment": null
   },
   {
@@ -1973,6 +2125,14 @@
     "link": "https://www.producthunt.com/products/clipzo",
     "published_at": "2026-12-03T06:56:55.000Z",
     "fingerprint": "5faf8b36b48870b47448a654012d7d617e6e1519",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Hintora",
+    "link": "https://www.producthunt.com/products/hintora",
+    "published_at": "2026-12-03T05:42:35.000Z",
+    "fingerprint": "f1543bd8f548640dbb1625dd5607d815ac192e40",
     "micro_judgment": null
   },
   {
