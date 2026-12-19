@@ -1,5 +1,53 @@
 [
   {
+    "source": "ANSA",
+    "title": "Luigi Mangione condannato a 35 anni di carcere",
+    "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
+    "published_at": "2026-12-19T09:35:04.000Z",
+    "fingerprint": "2ef71be404b62201a55497d5feb0afe92053a144",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Trent'anni senza Marcello Mastroianni, fascino senza tempo di un'icona del cinema",
+    "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/trentanni-senza-marcello-mastroianni-fascino-senza-tempo-di-unicona-del-cinema_aa5ef7ce-6ab1-48f4-b50f-4e7ea6f0743b.html",
+    "published_at": "2026-12-19T09:18:14.000Z",
+    "fingerprint": "7daab5518239819dd388f0ac7d5043dfaa86f16f",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "sweet’n savoury studio 3D prints hingeless sunglasses that snap shut into magnetic loop",
+    "link": "https://www.designboom.com/design/sweet-n-savoury-studio-3d-print-hingeless-sunglasses-magnetic-loop-through-everything-999/",
+    "published_at": "2026-12-18T19:10:24.000Z",
+    "fingerprint": "5b6fb78655fa2b5dd33ea2baf4f4adf2847fe96e",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Ragazza aggredita in università a Milano, 'volevo ucciderla'",
+    "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/ragazza-aggredita-in-universita-a-milano-volevo-ucciderla_7560a28f-9fd5-456c-8814-5f4842e1550c.html",
+    "published_at": "2026-12-18T18:42:25.000Z",
+    "fingerprint": "3126c5dceec0f6ee0eced332a1bf91e51e9fdd51",
+    "micro_judgment": null
+  },
+  {
+    "source": "ANSA",
+    "title": "Natale nei borghi più belli d'Italia",
+    "link": "https://www.ansa.it/canale_viaggi/notizie/borghi/2026/12/18/natale-nei-borghi-piu-belli-ditalia_6677d226-f65b-4c17-b09b-86b50545dce7.html",
+    "published_at": "2026-12-18T18:12:50.000Z",
+    "fingerprint": "703bd09ffaf98d2b29e1d874640a261d612cc8ef",
+    "micro_judgment": null
+  },
+  {
+    "source": "Designboom",
+    "title": "from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces",
+    "link": "https://www.designboom.com/design/recyclable-aluminum-architectural-ceramics-spanish-design-surfaces/",
+    "published_at": "2026-12-18T11:20:04.000Z",
+    "fingerprint": "267090a9d3a44f054713c7d6f6a8c931f8c6a021",
+    "micro_judgment": null
+  },
+  {
     "source": "Designboom",
     "title": "designboom readers mark 2026: meet the art winners voted by our community",
     "link": "https://www.designboom.com/art/designboom-readers-mark-2026-art-winners/",
@@ -981,6 +1029,14 @@
     "link": "https://www.producthunt.com/products/voyager-8",
     "published_at": "2026-12-11T17:21:52.000Z",
     "fingerprint": "a7bd81daeef2e36382de651085db1a61ead1b3c7",
+    "micro_judgment": null
+  },
+  {
+    "source": "Product Hunt",
+    "title": "Agentcall",
+    "link": "https://www.producthunt.com/products/agentcall-3",
+    "published_at": "2026-12-11T08:59:36.000Z",
+    "fingerprint": "90bea8cc4ebf839fa5a44968e1aad83d7b4377d7",
     "micro_judgment": null
   },
   {
